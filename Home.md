@@ -24,7 +24,7 @@ Other requirements we got from them:
   * Customers can filter by category or search term.
   * Each displayed item has a "Details" and an "Add to cart" button.
   
-  ![Landing page](_assets/100_ui/sketches/index.html.png)
+  ![Landing page](_assets/100_ui/sketches/page_index.png)
 
 ### View details of any product
 
@@ -32,7 +32,7 @@ Other requirements we got from them:
   * Activated when the user clicks a product's "Details" button.
   * Provides feature to add an item to the shopping cart.
   
-  ![Details](_assets/100_ui/sketches/details.html.png)
+  ![Details](_assets/100_ui/sketches/page_details.png)
 
 
 ### Buy multiple products
@@ -41,7 +41,7 @@ Other requirements we got from them:
   * For any item, customer can amend the number of units.
   * For any item, customer can amend whether to buy an item or not.
   
-  ![Shopping cart](_assets/100_ui/sketches/shopping-cart.html.png)
+  ![Shopping cart](_assets/100_ui/sketches/page_shopping-cart.png)
 
 
 ### Execution graph
