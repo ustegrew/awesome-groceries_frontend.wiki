@@ -11,7 +11,7 @@
 Other requirements we got from them:
 
   1. Simple use. Purchase of one product should be doable with a minimum of three mouse clicks.
-  2. Fast loading. If the website runs locally, each page should display in two seconds or less.
+  2. Fast loading. Each page should load and display in two seconds or less.
   3. Reactive. Any user action should result in some immediate feedback. For example, if the customer requests a page there should be an indicator that something is being loaded.
 
 
