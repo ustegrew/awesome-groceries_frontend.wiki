@@ -1,5 +1,7 @@
 # `AwesomeGroceries.com`
 
+Site is [online](http://ustegrew.github.io/samples/angular/awesomegroceries)
+
 `AwesomeGroceries` is a company selling groceries. They tasked us to create an online presence for them. Their online presence must allow customers to
 
   1. browse products
